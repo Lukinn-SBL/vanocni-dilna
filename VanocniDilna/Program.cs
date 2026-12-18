@@ -11,6 +11,7 @@ class Program
 
         NactiDarecky(darecky);
         VypisDarku(darecky);
+        VypisPocet(darecky);
 
         Console.ReadLine();
     }
@@ -36,8 +37,10 @@ class Program
             Console.WriteLine(i+1 + "." + darecky[i]);
         }
     }
-    
-    
 
-  
+    static void VypisPocet(List<string> seznam)
+    {
+        Console.WriteLine("\nDohromady jich máš: " + seznam.Count);
+    }
+    
 }
