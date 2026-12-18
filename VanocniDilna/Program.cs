@@ -1,4 +1,6 @@
-﻿namespace VanocniDilna;
+﻿using System.Globalization;
+
+namespace VanocniDilna;
 
 class Program
 {
@@ -7,5 +9,6 @@ class Program
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Console.WriteLine("Veselé Vánoce!");
         Console.WriteLine();
+        Console.WriteLine("jen tak zkouska");
     }
 }
