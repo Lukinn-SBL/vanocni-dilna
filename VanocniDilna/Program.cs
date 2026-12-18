@@ -4,6 +4,8 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        Console.OutputEncoding = System.Text.Encoding.UTF8;
+        Console.WriteLine("Veselé Vánoce!");
+        Console.WriteLine();
     }
 }
