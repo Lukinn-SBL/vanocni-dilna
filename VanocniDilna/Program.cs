@@ -10,6 +10,7 @@ class Program
         List<string> darecky = new List<string>();
 
         NactiDarecky(darecky);
+        VypisDarku(darecky);
 
         Console.ReadLine();
     }
@@ -26,6 +27,17 @@ class Program
             odpoved = Console.ReadLine();
         }
     }
+
+    static void VypisDarku(List<string> darecky)
+    {
+        Console.WriteLine("Zde jsou tvoje darecky:");
+        for (int i = 0; i < darecky.Count ; i++)
+        {
+            Console.WriteLine(i+1 + "." + darecky[i]);
+        }
+    }
+    
+    
 
   
 }
