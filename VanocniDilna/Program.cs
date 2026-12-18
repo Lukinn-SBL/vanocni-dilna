@@ -1,6 +1,4 @@
-﻿using System.Globalization;
-
-namespace VanocniDilna;
+﻿namespace VanocniDilna;
 
 class Program
 {
@@ -9,14 +7,15 @@ class Program
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Console.WriteLine("Veselé Vánoce!");
 
-        List<string> darecky = NactiDarecky();
+        List<string> darecky = new List<string>();
+
+        NactiDarecky(darecky);
 
         Console.ReadLine();
     }
 
-    static List<string> NactiDarecky()
+    static void NactiDarecky(List<string> seznam)
     {
-        List<string> seznam = new List<string>();
         Console.WriteLine("Copak nám letos Ježíšek nadělí?");
 
         string odpoved = Console.ReadLine();
@@ -26,9 +25,7 @@ class Program
             Console.WriteLine("Dárek: " + odpoved + " byl přidán do seznamu!");
             odpoved = Console.ReadLine();
         }
-
-        return seznam;
     }
 
- 
+  
 }
